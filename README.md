@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Portfolio (MERN)
 
 ## Run the backend
@@ -31,3 +32,6 @@ npm run dev    # http://localhost:5173
 
 Sign in at `/admin/login`, fill "Portfolio info", then add skills, experience,
 projects, and education.
+=======
+# Demo
+>>>>>>> c2d7113c315bd6acd45f0244bfc0ca9c90d611db
