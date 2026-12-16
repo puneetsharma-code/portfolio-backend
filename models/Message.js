@@ -1,0 +1,2 @@
+const m = require('mongoose');
+module.exports = m.model('Message', new m.Schema({ name: { type: String, required: true }, email: { type: String, required: true }, subject: { type: String, required: true }, message: { type: String, required: true } }, { timestamps: true }));

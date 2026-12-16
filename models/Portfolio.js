@@ -1,0 +1,2 @@
+const m = require('mongoose');
+module.exports = m.model('Portfolio', new m.Schema({ name: { type: String, default: 'Your Name' }, designation: { type: String, default: 'Full Stack Developer' }, tagline: String, intro: String, journey: String, goals: String, interests: [String], yearsExperience: { type: Number, default: 0 }, resumeUrl: String, github: String, linkedin: String, instagram: String, email: String }, { timestamps: true }));
