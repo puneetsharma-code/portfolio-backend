@@ -9,12 +9,18 @@
 
 const { Resend } = require('resend');
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+let resend;
 
 module.exports = async ({ name, email, subject, message }) => {
+  if (!process.env.RESEND_API_KEY) {
+    throw new Error('RESEND_API_KEY is required to send contact notifications');
+  }
+
+  if (!resend) {
+    resend = new Resend(process.env.RESEND_API_KEY);
+  }
 
   const { data, error } = await resend.emails.send({
-
     from: process.env.MAIL_FROM,
     to: [process.env.NOTIFY_TO],
 
